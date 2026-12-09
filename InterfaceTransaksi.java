@@ -1,0 +1,1 @@
+public interface InterfaceTransaksi {\n    void prosesTransaksi();\n}\n
